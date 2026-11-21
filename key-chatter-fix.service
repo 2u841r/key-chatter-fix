@@ -1,9 +1,9 @@
 [Unit]
-Description=Keyboard chatter filter (debounce KEY_C)
+Description=Keyboard chatter filter (debounce c, q, e)
 
 [Service]
 Type=simple
-ExecStart=/usr/bin/python3 -u /usr/local/lib/key-chatter-fix/filter.py 50 0
+ExecStart=/usr/bin/python3 -u /usr/local/lib/key-chatter-fix/filter.py 50 0 cqe
 Restart=always
 RestartSec=3
 
