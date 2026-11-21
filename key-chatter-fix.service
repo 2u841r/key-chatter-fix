@@ -1,0 +1,11 @@
+[Unit]
+Description=Keyboard chatter filter (debounce KEY_C)
+
+[Service]
+Type=simple
+ExecStart=/usr/bin/python3 -u /usr/local/lib/key-chatter-fix/filter.py 50 0
+Restart=always
+RestartSec=3
+
+[Install]
+WantedBy=multi-user.target
